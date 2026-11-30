@@ -51,6 +51,7 @@ jobs:
           test -f _site/seminar.ics
           grep -q "BEGIN:VEVENT" _site/seminar.ics
           grep -q "bookings.cloud.microsoft" _site/pickdate/index.html
+          grep -q "stanforduniversity.qualtrics.com" _site/video-release/index.html
 
       - uses: actions/upload-pages-artifact@v5
         with:

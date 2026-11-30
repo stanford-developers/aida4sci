@@ -5,8 +5,10 @@ project:
     - images/
     - fonts/
     - js/
-    # Plain HTML redirect for the /pickdate short link; see README.
+    # Plain HTML redirects for the /pickdate and /video-release short links;
+    # see README.
     - pickdate/
+    - video-release/
 
 website:
   title: "AI + Data for Science"

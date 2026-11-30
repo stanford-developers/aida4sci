@@ -89,6 +89,15 @@ immediate meta refresh, a script, and a fallback link). It is copied into
 When a new quarter gets a new Bookings page, replace the URL in
 `pickdate/index.html`. It appears four times; change them all.
 
+### The /video-release short link
+
+<https://aida4sci.stanford.edu/video-release> sends speakers to the Qualtrics
+video release sign-off form. It works exactly like `/pickdate`:
+`video-release/index.html` is a browser-side redirect, and `video-release/`
+is listed under `project.resources` in `_quarto.yml` so it lands in `_site/`.
+If the form is ever replaced, change the URL in `video-release/index.html` in
+all four places.
+
 ## "Up next" on the home page
 
 The home page shows the next seminar automatically — there is nothing to
