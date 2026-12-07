@@ -34,7 +34,19 @@
   url: "https://web.stanford.edu/~mcfrank/"
   affiliation: "Stanford University"
   photo: "images/speakers/michael-frank.jpg"
-
+  title: >-
+    Data efficiency in children and language models
+  abstract: >-
+    Large language models show intriguing emergent behaviors, yet they
+    receive at least three to four – and sometimes as much as six –
+    orders of magnitude more language data than human children. What
+    accounts for this vast difference in sample efficiency? I will
+    describe steps towards a paradigm in which we can address this
+    question. In particular, I'll discuss the use of egocentric video
+    ("baby headcam") data for model training, and the use of
+    developmental data for model evaluation. This paradigm provides a
+    model-based framework for exploring the nature of children's early
+    development.
 
 - date: 2027-01-13
   display_date: "January 13"
@@ -58,7 +70,20 @@
   url: "https://www.alexander.vision/emma"
   affiliation: "Northwestern University"
   photo: "images/speakers/emma-alexander.jpg"
-  # title and abstract to come
+  title: >-
+    Computational Cameras from Chromatic Behaviors
+  abstract: >-
+    Different animals see different colors using different principles,
+    and in many cases we don’t know what they’re doing or
+    why. Applying an engineering toolkit to unexplained behaviors
+    generates both scientific hypotheses and novel designs for
+    computational cameras. Because natural vision has evolved under
+    uncertain conditions and harsh resource constraints, bio-inspired
+    cameras can achieve remarkable robustness and order-of-magnitude
+    efficiency advantages over existing methods. In my lab, surprising
+    color-related behaviors reported in jumping spiders, cephalopods,
+    and mantis shrimps provide new cameras, algorithms, and design
+    principles for resource-limited computational imaging.
 
 - date: 2027-02-03
   display_date: "February 3"
