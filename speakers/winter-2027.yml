@@ -123,4 +123,6 @@
 
 - date: 2027-03-10
   display_date: "March 10"
-  tba: true
+  name: "Age Johannes van der Mei"
+  # title and abstract to come
+
