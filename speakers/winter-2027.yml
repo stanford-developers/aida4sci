@@ -54,7 +54,17 @@
   url: "https://profiles.stanford.edu/chichilnisky"
   affiliation: "Stanford University"
   photo: "images/speakers/ej-chichilnisky.jpg"
-  # title and abstract to come
+  title: >-
+    Understanding the neural code of the retina with large-scale data
+  abstract: >-
+    The retina is one of the best-understood circuits in the central
+    nervous system, but the visual signals that it sends to the brain
+    remain only partly understood. I will describe our efforts to
+    uncover new aspects of the neural code with a unique, large data
+    trove, consisting of over 500,000 individual neurons in the
+    primate retina recorded over 25 years. I will sketch our attempts
+    to more deeply understand this complex data trove and the
+    opportunities for AI to help us advance more rapidly.
 
 - date: 2027-01-20
   display_date: "January 20"
